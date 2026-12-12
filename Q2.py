@@ -3,7 +3,9 @@ b=10
 c=[10]
 d=[10]
 
-print(a)
-print(b)
-print(c)
-print(d)
+print(id(a))
+print(id(b))
+
+
+print(id(c))
+print(id(d))
